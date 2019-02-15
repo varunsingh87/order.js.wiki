@@ -50,3 +50,8 @@ if (typeof orders === 'object') { // If the array is initialized, do this
 	print(`\nYour total is \$${total}. \nEnjoy your meal!\n\n`);
 }
 ```
+
+## _2/15/19_
+
+Introducing discounts! Now, there are three new functions: `giveDiscount()`, `showDiscountPicture()`, and `findSeason()`. 
+`findSeason()` is a function taking from a stack overflow question that determines the equinox
