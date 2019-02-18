@@ -54,4 +54,6 @@ if (typeof orders === 'object') { // If the array is initialized, do this
 ## _2/15/19_
 
 Introducing discounts! Now, there are three new functions: `giveDiscount()`, `showDiscountPicture()`, and `findSeason()`. 
-`findSeason()` is a function taking from a stack overflow question that determines the equinox
+`findSeason()` is a function taken from a stack overflow question that determines the equinox. 
+`giveDiscount()` returns 80% of the first argument passed.
+`showDiscountPicture()` uses the DOM to manipulate the HTML into showing the picture. It is only called when the season is winter
