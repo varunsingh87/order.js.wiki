@@ -57,3 +57,17 @@ Introducing discounts! Now, there are three new functions: `giveDiscount()`, `sh
 `findSeason()` is a function taken from a stack overflow question that determines the equinox. 
 `giveDiscount()` returns 80% of the first argument passed.
 `showDiscountPicture()` uses the DOM to manipulate the HTML into showing the picture. It is only called when the season is winter
+
+## _2/19/19_
+
+I added a disclaimer. Hopefully, I will release by the end of the week. For the disclaimer, because I could not access the footer, and none of the scripts matched the relevance of the task I was trying to complete, I made a new file called `unaccessibleContent.js`. Right now, it only has three lines of code:
+- The window.onload method
+- Inside the block of this property function, I accessed the only element with class 'site-footer,' which was the footer tag. Then, I used a binary operation on the `innerHTML` property of the element. I added a `<span>` tag with a class of 'site-footer-disclaimer,' following the pattern. 
+
+Then, I added a CSS rule for `.site-footer-disclaimer` in additions.css:
+```
+.site-footer-disclaimer {
+    display: block;
+}
+```
+TTFN
